@@ -1,151 +1,125 @@
 {
   "business": {
-    "name": "Atelier Garment Exporters",
-    "phone": "+91 44 2815 9000",
-    "email": "inquiries@ateliergarments.com",
-    "address": "Atelier Towers, Sector 4, KASEZ, Chennai, Tamil Nadu 600096, India",
-    "yearEstablished": "1994",
-    "capacity": "2.4 Million Garments Annually"
+    "name": "Shrinath fabrics",
+    "full_address": "71, New Cloth Market, Sarangpur, Raipur, Ahmedabad, Gujarat 380002, India",
+    "phone": "+91 97256 77809",
+    "local_phone": "097256 77809",
+    "website": "http://www.shrinathfabrics.com/",
+    "rating": 5,
+    "total_reviews": 2,
+    "business_status": "OPERATIONAL",
+    "google_maps_url": "https://maps.google.com/?cid=16372772332292492109",
+    "lat": 23.0172938,
+    "lng": 72.60032319999999,
+    "open_now": true,
+    "weekday_hours": [
+      "Monday: 10:30 AM – 8:30 PM",
+      "Tuesday: 10:30 AM – 8:30 PM",
+      "Wednesday: 10:30 AM – 8:30 PM",
+      "Thursday: 10:30 AM – 8:30 PM",
+      "Friday: 10:30 AM – 8:30 PM",
+      "Saturday: 10:30 AM – 8:30 PM",
+      "Sunday: Closed"
+    ],
+    "types": [
+      "establishment",
+      "point_of_interest"
+    ],
+    "reviews": [
+      {
+        "author_name": "SANJAY THAKKAR",
+        "rating": 5,
+        "review": "Good products",
+        "time_ago": "a year ago"
+      },
+      {
+        "author_name": "Saurabh Singh",
+        "rating": 5,
+        "time_ago": "2 years ago"
+      }
+    ],
+    "photos": [
+      {
+        "width": 4624,
+        "height": 3468,
+        "photo_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=Ab43m-s0raFDCk_KcLjfmyFv0eXScivNDrdJH6G8eo66wVZ8a6LIyGv54BiVFXypzP6OMG-dzQIxWX-gl7zE7s-PjjVuv1HWhEKALedAZUzZY7xsSi4szT4-fM9GKi-WgJuwKjPHI1n3Ym-m_9UR6muoZyhBn991Wo1BPu9prCk5ez6E-ZKYil82IO2Ng1glcJSy7ncElej1IwWRqjbvgiidKolDqVPobHJdEyn2WF4b87OxFK9IwIenlMc-GtnInlRXRNrFBbb5SMvq5HYgowF5oA-XAWeKR45jutcHk_1WzdSiig&key=AIzaSyCAx-vT1jrVkMby9szUsAPORWFlhEmExZE"
+      },
+      {
+        "width": 1293,
+        "height": 1600,
+        "photo_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=Ab43m-uRH7hO7eedyaT5RZcPUIKyyTG2C-mzlXkYSY4dcH9SoT5EFv2uhw9EozlhcUXV4i6xJPpag-YmEUkE2tnhAMJpk8V1vrF5oz8V2JBkkvuNWrkCgH52NXYIfp9PsFNXa8JCRlvpNQbXC4K2ljmfoILcWYjH-0FUwPQRovZtiLJqFZ-IhMLCO-tEQN9dlT8G7i6l3R99e-jfIVNOr8P4gxFZu76chSYbiIP_HYnLMX2454MCSMPBAO_9oD_zTz3lRO97i0y4DUTCskrvpgDoZSAv0F5dFSEh_WBDQANqVKOnRg&key=AIzaSyCAx-vT1jrVkMby9szUsAPORWFlhEmExZE"
+      },
+      {
+        "width": 1200,
+        "height": 1600,
+        "photo_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=Ab43m-ty8vMuMSfyHngH4WwpkGKmqhfpgEzytcCmlDmvacrtFa78z9yZF2Qo9FsMiUe5vYTJYLVvuYQVGppqMkCzSJzSm0npHYBIcYaDgu61oCGMCZqY-u96yaNpNPxDV1Jm16A-hXzbZoNppcfS2Lhi1zdvfPZdKkGZSO53zxl9fzWCXplwZBrCgRzBr3d_Oz0VaBrqz8z1pwbaC7zwQs-OEDmvmX8CatopELXH_lR8craFm5lRHY9afAfDzrXCRlLkFBlOIawafSgnPpVqund4HMxi5XVsYe08q2ti7WTfqfh0EQ&key=AIzaSyCAx-vT1jrVkMby9szUsAPORWFlhEmExZE"
+      },
+      {
+        "width": 1600,
+        "height": 1437,
+        "photo_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=Ab43m-uPn-DtY0HhWlhsdpaQD9TXgGZIAHZSPakXWuOgIyKgzRnUbUetV03w7NzSL6Rz-MHWUMbJcTVsKj0ceSDIyJltd8clyjC1Bu64-LfM5k7m3YhGLvqS6q6hdhxyCVnOlFIiEQc5kzBOHQzWSUONIeFr5Aj4Xhwt8mA2lV3p-PGrleSms0p8PZtPL1KlCgGAWygtNUlQDrRLTPq-bd9zMxLaGiLaJOCK-qxhFTcfi0Q_l_gYrII2XNpKiKt9YJdsQQF7ky7VcRxfzeVdniqN9WHsuQvEALj05DT2VkxHAwj9yw&key=AIzaSyCAx-vT1jrVkMby9szUsAPORWFlhEmExZE"
+      },
+      {
+        "width": 2790,
+        "height": 1943,
+        "photo_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=Ab43m-uknnfaBjDZJVYIR_dEC_f3CBARTijgJu9EZ2dHtFRsWZn5Jjl1LIwLJLjUhZErcP_ViL7lImjmYWrJrmjX3xuE-Z3iXQzuyRXdvMR3oyFyyzXYXbzGm15ATxsk2ka4lzbEVsme8jfrH5JEPGtA-CFF8f4qp-kfGoGeAU0kVigleK8Y6QSIwMOSBkm5GwM5zgQ30vGCyaytAQX6GdiIAZdGZzvJDYScpE8q14jS5a1zaDf5C_OQhfk4GTCiFeMORemDu-W6D2_aL1bibQYChyBOPfYd--v7g1njPDfe_KLGWA&key=AIzaSyCAx-vT1jrVkMby9szUsAPORWFlhEmExZE"
+      },
+      {
+        "width": 3468,
+        "height": 4624,
+        "photo_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=Ab43m-uvFjdzMXSiU9KBjINK271lhiF6rCXaXdeXN3pxwvkfHrsU5zC41QYMJjeUtgkTwUH7mnMovEvM1WP8ba5CL4RkywwbAZq9meKZmNc_ETo_lj0pUkL13UZXaF2CJbo3PagQyIS0fD0bOElJPRxrmbrM78sO6VFixj5xAwJCzR1ChayKLVBLb9xfZuXZNDTkCwescwIIosA6xUW1rAvYgEDG6eftvn5PjRN-0ruOm5LiHx5cYgtiDnZfUCyBHLoreY-rHkyiIXpvKR9CbsKcwv4vi96CtqFvDRszSW5BeM1IfA&key=AIzaSyCAx-vT1jrVkMby9szUsAPORWFlhEmExZE"
+      }
+    ],
+    "main_photo_url": "https://maps.googleapis.com/maps/api/place/photo?maxwidth=1600&photo_reference=Ab43m-s0raFDCk_KcLjfmyFv0eXScivNDrdJH6G8eo66wVZ8a6LIyGv54BiVFXypzP6OMG-dzQIxWX-gl7zE7s-PjjVuv1HWhEKALedAZUzZY7xsSi4szT4-fM9GKi-WgJuwKjPHI1n3Ym-m_9UR6muoZyhBn991Wo1BPu9prCk5ez6E-ZKYil82IO2Ng1glcJSy7ncElej1IwWRqjbvgiidKolDqVPobHJdEyn2WF4b87OxFK9IwIenlMc-GtnInlRXRNrFBbb5SMvq5HYgowF5oA-XAWeKR45jutcHk_1WzdSiig&key=AIzaSyCAx-vT1jrVkMby9szUsAPORWFlhEmExZE"
   },
   "website_config": {
-    "theme": "dark-editorial",
-    "navbarVariant": "glassmorphism",
-    "footerVariant": "editorial-footer",
+    "theme": "premium-minimal",
+    "navbarVariant": "centered-logo",
+    "footerVariant": "minimal-inline",
     "branding": {
-      "style": "Avant-Garde Studio",
-      "tone": "mysterious-luxurious"
+      "style": "Refined",
+      "tone": "Sophisticated"
     },
     "layout": {
       "sections": [
-        { "type": "Hero", "variant": "fullscreen-fashion" },
-        { "type": "About", "variant": "editorial-story" },
-        { "type": "Stats", "variant": "split-metrics" },
-        { "type": "Process", "variant": "image-process" },
-        { "type": "Reviews", "variant": "stacked-cards" },
-        { "type": "Contact", "variant": "dark-contact" }
+        {
+          "type": "Hero",
+          "variant": "fullscreen-fashion"
+        },
+        {
+          "type": "About",
+          "variant": "minimal-brand"
+        },
+        {
+          "type": "Gallery",
+          "variant": "masonry"
+        },
+        {
+          "type": "Contact",
+          "variant": "minimal-contact"
+        }
       ]
     }
   },
   "website_content": {
     "hero": {
-      "tagline": "Architecting High-End Apparel for the World's Leading Fashion Houses",
-      "description": "Atelier Garment Exporters is a premier, luxury apparel and high-performance streetwear manufacturer. Running out of an advanced carbon-neutral facility in Chennai, India, we specialize in high-concept fashion export, working with elite global brands to bring conscious, couture-grade garment production to life at scale."
+      "title": "The Art of Premium Textiles. Redefined.",
+      "subtitle": "Discover a curated collection where quality meets unparalleled design, crafted for the discerning visionary.",
+      "primaryButton": "Explore Collections",
+      "secondaryButton": "Request a Consultation"
     },
     "about": {
-      "title": "Crafting conscious garment solutions for the contemporary epoch.",
-      "description": "Atelier Garment Exporters works with elite global brands to bring conscious, couture-grade garment production to life at scale. Operating out of an advanced carbon-neutral facility in Chennai, India, we specialize in high-concept fashion export, zero liquid discharge dyeing, and 3D precision draping."
+      "title": "Curating Excellence in Textiles",
+      "description": "Shrinath Fabrics is dedicated to providing an unparalleled selection of premium textiles. We blend tradition with modern sophistication, offering fabrics that inspire and define elegance for the most exclusive creations."
     },
-    "stats": [
-      { "value": "30+", "label": "Global Brands Supported" },
-      { "value": "2.4M", "label": "Annual Garments Shipped" },
-      { "value": "98%", "label": "Water Recycled in Dyeing" },
-      { "value": "100%", "label": "Ethical Labor Compliance" }
-    ],
-    "fabrics": [
-      {
-        "name": "Ultra-Heavyweight Loopback Terry",
-        "weight": "480 GSM",
-        "composition": "100% Organic Long-Staple Cotton",
-        "description": "Designed for premier luxury streetwear. Highly robust structure, immense softness, and a clean structured drape.",
-        "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?q=80&w=1600&auto=format&fit=crop"
-      },
-      {
-        "name": "Tailored Silk-Wool Blends",
-        "weight": "240 GSM",
-        "composition": "70% Virgin Wool / 30% Mulberry Silk",
-        "description": "Engineered for high-end luxury draping and soft structure. Breathable warmth with a natural subtle sheen.",
-        "image": "https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?q=80&w=1600&auto=format&fit=crop"
-      },
-      {
-        "name": "Technical Recycled Ripstop Nylon",
-        "weight": "110 GSM",
-        "composition": "100% GRS Recycled Post-Consumer Nylon",
-        "description": "Ultra-lightweight micro-ripstop with sustainable water-repellent coating. Engineered for performance outerwear.",
-        "image": "https://images.unsplash.com/photo-1618220179428-22790b461013?q=80&w=1600&auto=format&fit=crop"
-      }
-    ],
-    "process": [
-      {
-        "step": "01",
-        "title": "Ethical Sourcing & Fiber Selection",
-        "description": "We secure superior long-staple organic cottons, sustainable wood-derived Tencel, and certified recycled technical fibers."
-      },
-      {
-        "step": "02",
-        "title": "Architectural Drafting & Pattern Modeling",
-        "description": "Collaborating closely with brand design teams, our engineers utilize advanced 3D pattern scanning for ultra-precise draping."
-      },
-      {
-        "step": "03",
-        "title": "Conscious Wet Processing",
-        "description": "Using high-efficiency low-liquor ratio dyeing machinery that recycles 98% of process water through zero liquid discharge systems."
-      },
-      {
-        "step": "04",
-        "title": "Craftsmanship-First Assembly",
-        "description": "Each line of stitching is managed by specialized artisans with decades of experience in working with high-end tailored garments."
-      }
-    ],
-    "gallery": [
-      {
-        "url": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1600&auto=format&fit=crop",
-        "title": "Precision tailoring assembly line",
-        "category": "Facility"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1600&auto=format&fit=crop",
-        "title": "Premium fashion collection inspection",
-        "category": "Showcase"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=1600&auto=format&fit=crop",
-        "title": "Conscious textile washing",
-        "category": "Processing"
-      },
-      {
-        "url": "https://images.unsplash.com/photo-1479064555552-3ef4979f8908?q=80&w=1600&auto=format&fit=crop",
-        "title": "Artisanal quality stitching control",
-        "category": "Craftsmanship"
-      }
-    ],
-    "reviews": [
-      {
-        "quote": "Atelier Exporters changed how we look at technical outerwear production. Their precision pattern engineering matched our strict luxury blueprints perfectly, and their ethical traceability metrics are unparalleled in the global supply chain.",
-        "author": "Marcus Sterling",
-        "role": "Director of Sourcing, Sterling Outerwear (London)"
-      },
-      {
-        "quote": "In high-concept modern streetwear, fabric handfeel and weight are everything. Atelier's custom loopback terry is the finest on the market, period. Their execution of zero-liquid discharge dyeing is a blueprint for the future of apparel.",
-        "author": "Elena Rossi",
-        "role": "Head of Production, NVRMIND Collective (Milan)"
-      }
-    ],
-    "faq": [
-      {
-        "question": "What are your Minimum Order Quantities (MOQs)?",
-        "answer": "To maintain our rigorous craftsmanship controls, our standard MOQs are 1,000 units per style / 500 units per colorway. Custom fabric developments may require higher initial volumes depending on fiber sourcing requirements."
-      },
-      {
-        "question": "How do you trace your raw organic fibers?",
-        "answer": "Every shipment of raw material is fully documented with direct transaction certificates under Global Organic Textile Standard (GOTS) and OCS certification. We provide complete transparent supply-chain documentation directly to brand partners."
-      },
-      {
-        "question": "What are your standard shipping lead times?",
-        "answer": "Our normal production timeline spans 8 to 12 weeks from tech-pack signoff and fabric approval. We utilize highly direct ocean cargo corridors via Chennai Port and fast air-freight pathways to major EU/US logistics hubs."
-      }
-    ],
-    "cta": {
-      "title": "Secure Your Brand's Next Autumn/Winter Production Run",
-      "subtitle": "Production Allocation",
-      "description": "We are now accepting custom fabric developments and production contracts for the upcoming collection cycle."
+    "gallery": {
+      "title": "A Glimpse into Our Craft",
+      "description": "Immerse yourself in the visual artistry of our collections. Each fabric tells a story of meticulous design and superior quality."
+    },
+    "contact": {
+      "title": "Connect with Our Experts",
+      "description": "Let us assist you in sourcing the perfect textiles for your next project. Reach out for bespoke consultations and inquiries.",
+      "buttonText": "Get in Touch"
     }
-  },
-  "seo": {
-    "title": "Atelier Garment Exporters | High-End Sustainable Apparel Manufacture",
-    "description": "Global, luxury garment and premium streetwear exporters. Operating dynamic carbon-neutral mills specializing in high-concept fashion, ethical organic fibers, and zero liquid discharge production."
-  },
-  "socials": {
-    "instagram": "https://instagram.com/ateliergarments",
-    "linkedin": "https://linkedin.com/company/atelier-garment-exporters"
   }
 }
